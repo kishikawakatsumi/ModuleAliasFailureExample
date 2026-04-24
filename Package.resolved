@@ -1,0 +1,15 @@
+{
+  "originHash" : "e1530f441954744b690c392ebdf7b0fd2ee86ee66fb6823aebbe7ad9c46d217b",
+  "pins" : [
+    {
+      "identity" : "calculator",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/cybozu/Calculator",
+      "state" : {
+        "branch" : "main",
+        "revision" : "c7401b4b1cfa3659558717d8d6d10a316e06d550"
+      }
+    }
+  ],
+  "version" : 3
+}
