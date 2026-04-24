@@ -1,6 +1,8 @@
 import CalculatorLibs
 
 final class Calculator {
-  init() {}
+  init() {
+      print(CalculatorLibs.Calculator.self)
+  }
 }
 

@@ -16,6 +16,9 @@ let package = Package(
     ],
     targets: [
         .target(
+            name: "Calculator"
+        ),
+        .target(
             name: "ModuleAliasExample",
             dependencies: [
                 .product(
@@ -23,6 +26,7 @@ let package = Package(
                     package: "Calculator",
                     moduleAliases: ["Calculator": "CalculatorLibs"]
                 ),
+                .target(name: "Calculator")
             ]
         ),
     ]
